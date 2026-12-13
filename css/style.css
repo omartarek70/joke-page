@@ -283,3 +283,110 @@
   color: #00ff88;
   box-shadow: 0 0 15px white;
 }
+
+/* ---------- Phone layout, 13 Dec 2026 ---------- */
+@media (max-width: 767.98px) {
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    /* The hero was a fixed 800px block with an absolutely positioned card on
+       top, so the card floated over the sections below and the page was wider
+       than the screen. Everything here is width-bound to the viewport and in
+       normal flow, with the tilt kept. */
+    .joke {
+        height: auto;
+        display: block;
+        padding: 10px 0 0;
+    }
+
+    .joker {
+        position: static;
+        border-radius: 0;
+        padding: 10px 0 26px;
+    }
+
+    .joker .navbar {
+        width: 94%;
+        padding: 10px 14px;
+    }
+
+    .item {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 0 16px;
+        margin-top: 14px;
+    }
+
+    .item-text {
+        align-items: center;
+        width: 100%;
+    }
+
+    .item-text h2 {
+        width: auto;
+        max-width: 100%;
+        font-size: 22px;
+        margin: 14px auto 8px;
+        padding: 8px 16px;
+        transform: rotate(6deg);
+    }
+
+    .item-text p {
+        width: auto;
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 1.5;
+        padding: 16px;
+        margin: 8px auto 0;
+        transform: rotate(-4deg);
+    }
+
+    .good {
+        height: auto;
+        display: block;
+        padding: 34px 16px 42px;
+    }
+
+    .good-text h2 {
+        font-size: 30px;
+        padding: 0 10px;
+    }
+
+    .good-text h2::before,
+    .good-text h2::after {
+        width: 36px;
+    }
+
+    .good-text p {
+        font-size: 16px;
+        margin-top: 6px;
+    }
+
+    .card {
+        max-width: 100%;
+        padding: 22px 16px;
+        margin-top: 24px;
+    }
+
+    .card h2 {
+        font-size: 15px;
+        padding: 6px 0;
+    }
+
+    .card h3 {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+
+    .card button {
+        font-size: 15px;
+        padding: 10px 16px;
+    }
+}
