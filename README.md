@@ -2,7 +2,7 @@
 
 Two feeds of jokes on one page: a "good joke" button and a "bad joke" button. Every press fetches a fresh two-part joke and shows it in the card. One static page, no build step, no backend, no API key.
 
-**Live:** https://omartarek70.github.io/joke-page/
+**Live:** https://joke-page-drab.vercel.app/
 
 ## What is in here
 
